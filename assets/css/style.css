@@ -1,0 +1,11 @@
+body { background: #f5f6fa; }
+.card-stat .angka { font-size: 2rem; font-weight: 700; }
+.card-stat .bi { font-size: 2.2rem; opacity: .5; }
+.table thead th { white-space: nowrap; }
+.judul-halaman { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+
+@media print {
+    .no-print { display: none !important; }
+    body { background: #fff; }
+    .card { border: 1px solid #ccc !important; box-shadow: none !important; }
+}
